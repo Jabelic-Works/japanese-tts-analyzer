@@ -3,3 +3,8 @@ packages:
   - "packages/analyze-contract"
   - "packages/tts-playground"
   - "apps/analyze-backend"
+
+allowBuilds:
+  esbuild@0.27.3: true
+  sharp@0.34.5: true
+  workerd@1.20260329.1: true
